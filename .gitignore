@@ -1,0 +1,9 @@
+# Dependencias (se instalan con "npm install")
+node_modules/
+
+# Datos locales de usuarios (se generan al registrar usuarios)
+datos/usuarios.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

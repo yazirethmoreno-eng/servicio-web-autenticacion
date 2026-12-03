@@ -1,0 +1,8 @@
+Evidencia: GA7-220501096-AA5-EV01 - Diseño y desarrollo de servicios web (caso)
+Aprendiz: Yazireth Llerena
+Ficha: 3336196
+Instructora: Bibiana Arias
+Proyecto: Servicio web de registro e inicio de sesión
+
+Enlace del repositorio en GitHub:
+https://github.com/yazirethmoreno-eng/servicio-web-autenticacion

@@ -1,0 +1,24 @@
+{
+  "name": "servicio-web-autenticacion",
+  "version": "1.0.0",
+  "description": "Servicio web (API REST) para registro e inicio de sesión de usuarios - Evidencia AA5_EV01 SENA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test pruebas/auth.test.js",
+    "test:postman": "npx newman run postman/API_Autenticacion.postman_collection.json -e postman/Local.postman_environment.json"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "registro",
+    "login",
+    "express",
+    "sena"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.22.3"
+  }
+}
